@@ -1,0 +1,7 @@
+tiktoken
+transformers
+huggingface_hub
+pandas
+plotly
+jupyter
+jupytext
